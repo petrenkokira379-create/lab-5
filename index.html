@@ -1,0 +1,71 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Лабораторная 5 (CSS Grid)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>TechShop</h2>
+        <nav>
+            <a href="#">Главная</a>
+            <a href="#">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="page-layout">
+        
+        <aside class="sidebar">
+            <h3>Фільтри</h3>
+            <ul>
+                <li><label><input type="checkbox"> Ноутбуки</label></li>
+                <li><label><input type="checkbox"> Смартфони</label></li>
+                <li><label><input type="checkbox"> Планшети</label></li>
+                <li><label><input type="checkbox"> Аксесуари</label></li>
+            </ul>
+        </aside>
+
+        <section class="products-content">
+            <h2>Популярні товари</h2>
+            
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="image-placeholder">Фото 1</div>
+                    <h4>Ноутбук X1</h4>
+                    <p>Ціна: 25 000 грн</p>
+                    <button>В кошик</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="image-placeholder">Фото 2</div>
+                    <h4>Смартфон Y2</h4>
+                    <p>Ціна: 12 000 грн</p>
+                    <button>В кошик</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="image-placeholder">Фото 3</div>
+                    <h4>Планшет Z3</h4>
+                    <p>Ціна: 18 500 грн</p>
+                    <button>В кошик</button>
+                </article>
+                
+                <article class="product-card">
+                    <div class="image-placeholder">Фото 4</div>
+                    <h4>Навушники W4</h4>
+                    <p>Ціна: 3 000 грн</p>
+                    <button>В кошик</button>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechShop</p>
+    </footer>
+
+</body>
+</html>
